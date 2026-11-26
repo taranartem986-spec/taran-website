@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Нейронні мережі — Штучний інтелект сьогодні</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="sec-how">
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html"><span class="logo-mark">AI</span> ШІ сьогодні</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">☰ Меню</button>
+    <nav class="main-nav" id="nav">
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="how-ai-works.html" class="active">Як працює ШІ</a></li>
+        <li><a href="ai-in-life.html">ШІ в житті</a></li>
+        <li><a href="ai-future.html">Майбутнє ШІ</a></li>
+        <li><a href="about.html">Про автора</a></li>
+        <li><a href="sitemap.html">Карта сайту</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="container">
+    <div class="breadcrumbs"><a href="index.html">Головна</a><span class="sep">›</span><a href="how-ai-works.html">Як працює ШІ</a><span class="sep">›</span>Нейронні мережі</div>
+    <span class="level-badge">Як працює ШІ</span>
+    <h1>Нейронні мережі</h1>
+    <p>Саме нейромережі стоять за чат-ботами, розпізнаванням облич і генерацією картинок. Розберімося, як вони влаштовані.</p>
+  </div>
+</section>
+
+<main>
+  <div class="container layout">
+
+    <aside class="sidebar">
+      <h3>У цьому розділі</h3>
+      <ul>
+        <li><a href="machine-learning.html">Машинне навчання</a></li>
+        <li><a href="neural-networks.html" class="active">Нейронні мережі</a></li>
+      </ul>
+      <a class="up" href="how-ai-works.html">← До розділу «Як працює ШІ»</a>
+    </aside>
+
+    <article>
+      <h2>Натхнення — людський мозок</h2>
+      <p>Мозок людини складається приблизно з 86 мільярдів нейронів, які передають сигнали один одному. <strong>Штучна нейронна мережа</strong> — це дуже спрощена математична модель цього процесу. «Нейрони» в ній — це не клітини, а прості обчислення в комп'ютері.</p>
+
+      <h2>Як працює один штучний нейрон</h2>
+      <ol>
+        <li>Отримує кілька чисел на вхід (наприклад, яскравість пікселів).</li>
+        <li>Множить кожне число на свою <strong>вагу</strong> — коефіцієнт важливості.</li>
+        <li>Додає все разом.</li>
+        <li>Пропускає результат через <strong>функцію активації</strong>, яка вирішує, наскільки сильно нейрон «спрацює».</li>
+      </ol>
+      <p>Під час навчання мережа змінює саме ваги. Сучасні великі моделі мають мільярди таких ваг.</p>
+
+      <h2>Шари мережі</h2>
+      <svg viewBox="0 0 520 210" role="img" aria-label="Вхідний, прихований і вихідний шари нейромережі" style="background:#f5f6fb;border-radius:12px;margin:8px 0 16px">
+        <g stroke="#c9c4ff" stroke-width="1.2">
+          <line x1="90" y1="55" x2="260" y2="40"/><line x1="90" y1="55" x2="260" y2="95"/><line x1="90" y1="55" x2="260" y2="150"/>
+          <line x1="90" y1="140" x2="260" y2="40"/><line x1="90" y1="140" x2="260" y2="95"/><line x1="90" y1="140" x2="260" y2="150"/>
+          <line x1="260" y1="40" x2="430" y2="95"/><line x1="260" y1="95" x2="430" y2="95"/><line x1="260" y1="150" x2="430" y2="95"/>
+        </g>
+        <g fill="#5b4cf0">
+          <circle cx="90" cy="55" r="14"/><circle cx="90" cy="140" r="14"/>
+          <circle cx="260" cy="40" r="14"/><circle cx="260" cy="95" r="14"/><circle cx="260" cy="150" r="14"/>
+        </g>
+        <circle cx="430" cy="95" r="16" fill="#0f9f8f"/>
+        <g font-family="Segoe UI, Arial" font-size="14" fill="#1b1f3a" text-anchor="middle">
+          <text x="90" y="195">Вхідний шар</text>
+          <text x="260" y="195">Прихований шар</text>
+          <text x="430" y="195">Вихідний шар</text>
+        </g>
+      </svg>
+      <ul>
+        <li><strong>Вхідний шар</strong> отримує дані: пікселі зображення, слова, звук.</li>
+        <li><strong>Приховані шари</strong> поступово виділяють ознаки. Перші шари помічають лінії та кути, наступні — форми, ще глибші — цілі об'єкти, наприклад «око» чи «колесо».</li>
+        <li><strong>Вихідний шар</strong> видає відповідь: «на фото кіт з імовірністю 97 %».</li>
+      </ul>
+
+      <div class="note"><strong>Глибоке навчання (deep learning)</strong> — це навчання нейромереж із багатьма прихованими шарами. Воно стало можливим завдяки великим обсягам даних з інтернету та потужним відеокартам (GPU).</div>
+
+      <h2>Популярні типи нейромереж</h2>
+      <table>
+        <tr><th>Тип</th><th>Для чого</th></tr>
+        <tr><td><strong>Згорткові (CNN)</strong></td><td>Зображення і відео: розпізнавання облич, медичні знімки</td></tr>
+        <tr><td><strong>Рекурентні (RNN)</strong></td><td>Послідовності: мовлення, текст, прогноз погоди</td></tr>
+        <tr><td><strong>Трансформери</strong></td><td>Основа сучасних чат-ботів і перекладачів. Архітектуру запропонували дослідники Google у 2017 році</td></tr>
+        <tr><td><strong>Дифузійні моделі</strong></td><td>Генерація зображень із тексту, наприклад «намалюй кота-астронавта»</td></tr>
+      </table>
+
+      <h2>Як «думає» чат-бот</h2>
+      <p>Велика мовна модель (LLM) навчалася на величезному обсязі текстів і вміє дуже добре передбачати, яке слово (точніше, частина слова — <em>токен</em>) має йти далі. Генеруючи відповідь токен за токеном, вона створює зв'язний текст. Тому чат-бот може звучати впевнено, навіть коли помиляється. Такі помилки називають <strong>«галюцинаціями»</strong>, і важливі факти завжди варто перевіряти.</p>
+
+
+      <div class="pager">
+        <a href="machine-learning.html"><small>← Назад</small>Машинне навчання</a>
+        <a class="next" href="ai-in-life.html"><small>Наступний розділ →</small>ШІ в житті</a>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>© <span class="year">2026</span> «Штучний інтелект сьогодні». Автор: <a href="about.html">Таран Артем</a></div>
+    <nav><a href="index.html">Головна</a><a href="sitemap.html">Карта сайту</a><a href="about.html">Про автора</a></nav>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

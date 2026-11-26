@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Машинне навчання — Штучний інтелект сьогодні</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="sec-how">
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html"><span class="logo-mark">AI</span> ШІ сьогодні</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">☰ Меню</button>
+    <nav class="main-nav" id="nav">
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="how-ai-works.html" class="active">Як працює ШІ</a></li>
+        <li><a href="ai-in-life.html">ШІ в житті</a></li>
+        <li><a href="ai-future.html">Майбутнє ШІ</a></li>
+        <li><a href="about.html">Про автора</a></li>
+        <li><a href="sitemap.html">Карта сайту</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="container">
+    <div class="breadcrumbs"><a href="index.html">Головна</a><span class="sep">›</span><a href="how-ai-works.html">Як працює ШІ</a><span class="sep">›</span>Машинне навчання</div>
+    <span class="level-badge">Як працює ШІ</span>
+    <h1>Машинне навчання</h1>
+    <p>Звичайна програма робить те, що їй написав програміст. Програма з машинним навчанням сама знаходить правила, вивчаючи приклади.</p>
+  </div>
+</section>
+
+<main>
+  <div class="container layout">
+
+    <aside class="sidebar">
+      <h3>У цьому розділі</h3>
+      <ul>
+        <li><a href="machine-learning.html" class="active">Машинне навчання</a></li>
+        <li><a href="neural-networks.html">Нейронні мережі</a></li>
+      </ul>
+      <a class="up" href="how-ai-works.html">← До розділу «Як працює ШІ»</a>
+    </aside>
+
+    <article>
+      <h2>Ідея: вчитися на прикладах</h2>
+      <p>Уяви, що треба написати програму, яка відрізняє котів від собак на фото. Прописати правила вручну («якщо вуха гострі, то…») майже неможливо: порід і ракурсів занадто багато. Натомість програмі показують тисячі фотографій з підписами «кіт» чи «собака», і вона сама підбирає ознаки, за якими їх розрізняти.</p>
+      <p><strong>Машинне навчання (machine learning)</strong> — це підхід, за якого комп'ютер покращує результат завдяки досвіду, тобто даним, а не завдяки новим інструкціям від програміста.</p>
+
+      <div class="note"><strong>Головне правило:</strong> модель настільки хороша, наскільки хороші дані, на яких вона навчалася. Якщо в даних є помилки чи упередження, модель їх повторить.</div>
+
+      <h2>Три види навчання</h2>
+      <table>
+        <tr><th>Вид</th><th>Як навчається</th><th>Приклад</th></tr>
+        <tr><td><strong>З учителем</strong><br>(supervised)</td><td>Отримує приклади разом із правильними відповідями</td><td>Фільтр спаму: листи вже позначено як «спам» або «не спам»</td></tr>
+        <tr><td><strong>Без учителя</strong><br>(unsupervised)</td><td>Отримує дані без відповідей і сам шукає в них групи та закономірності</td><td>Магазин ділить покупців на групи за схожими покупками</td></tr>
+        <tr><td><strong>З підкріпленням</strong><br>(reinforcement)</td><td>Діє методом спроб і помилок, отримуючи «нагороду» за вдалі дії</td><td>ШІ вчиться грати в гру, набираючи якомога більше очок</td></tr>
+      </table>
+
+      <h2>Як проходить навчання моделі</h2>
+      <ol>
+        <li><strong>Збір даних.</strong> Фото, тексти, таблиці — чим більше і чим якісніші, тим краще.</li>
+        <li><strong>Підготовка.</strong> Дані очищають від помилок і ділять на навчальну та тестову частини.</li>
+        <li><strong>Навчання.</strong> Модель робить прогнози, порівнює їх із правильними відповідями і поступово виправляє свої внутрішні параметри.</li>
+        <li><strong>Перевірка.</strong> Модель тестують на даних, яких вона ще не бачила. Так видно, чи вона справді навчилася, а не просто «зазубрила» приклади.</li>
+        <li><strong>Використання.</strong> Готову модель вбудовують у застосунок, наприклад у камеру смартфона.</li>
+      </ol>
+
+      <h2>Де ти вже з цим стикався</h2>
+      <ul>
+        <li>Рекомендації в YouTube, TikTok і Spotify.</li>
+        <li>Автозаповнення та виправлення помилок на клавіатурі телефона.</li>
+        <li>Розблокування смартфона за обличчям.</li>
+        <li>Перекладачі на кшталт Google Translate.</li>
+      </ul>
+
+
+      <div class="pager">
+        <a href="how-ai-works.html"><small>← Назад</small>Як працює ШІ</a>
+        <a class="next" href="neural-networks.html"><small>Далі →</small>Нейронні мережі</a>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>© <span class="year">2026</span> «Штучний інтелект сьогодні». Автор: <a href="about.html">Таран Артем</a></div>
+    <nav><a href="index.html">Головна</a><a href="sitemap.html">Карта сайту</a><a href="about.html">Про автора</a></nav>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
