@@ -513,3 +513,15 @@ th { background: var(--accent-soft); }
   article { padding: 22px; }
   .author { grid-template-columns: 1fr; justify-items: center; text-align: center; }
 }
+
+/* ---------- Підсумкова презентація ---------- */
+.slides { display: grid; gap: 26px; margin-top: 18px; }
+.slides figure { margin: 0; }
+.slides img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+.slides figcaption { margin-top: 8px; color: var(--muted); font-size: .95rem; text-align: center; }
