@@ -525,3 +525,28 @@ th { background: var(--accent-soft); }
   box-shadow: var(--shadow);
 }
 .slides figcaption { margin-top: 8px; color: var(--muted); font-size: .95rem; text-align: center; }
+/* Виділена вкладка «Презентація» */
+.main-nav a.nav-pres {
+  background: linear-gradient(135deg, #f59e0b, #ef4444);
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 4px 14px rgba(239, 68, 68, .35);
+}
+.main-nav a.nav-pres:hover { background: linear-gradient(135deg, #fbbf24, #f87171); color: #fff; }
+.main-nav a.nav-pres.active { box-shadow: 0 0 0 2px #fff, 0 4px 14px rgba(239, 68, 68, .45); }
+.btn.pres { background: linear-gradient(135deg, #f59e0b, #ef4444); }
+
+@media (max-width: 1000px) {
+  .menu-toggle { display: block; }
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: var(--dark);
+    padding: 8px 20px 16px;
+  }
+  .main-nav.open { display: block; }
+  .main-nav ul { flex-direction: column; }
+}
